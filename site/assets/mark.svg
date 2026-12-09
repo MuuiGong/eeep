@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16" fill="none" role="img" aria-label="EEEP">
+  <style>
+    .mark { fill: #0D1117; }
+    @media (prefers-color-scheme: dark) {
+      .mark { fill: #FFFFFF; }
+    }
+  </style>
+  <path class="mark" d="M1 1H10A5 5 0 0 1 10 11H5V9H10A3 3 0 0 0 10 3H3V5H10V7H3V13H10V15H1Z" />
+</svg>

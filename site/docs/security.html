@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Security notes | EEEP</title><link href="../assets/site.css" rel="stylesheet"><link rel="icon" href="../assets/mark.svg" type="image/svg+xml"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="mast"><div class="wrap mast-inner">
+<a class="brand" href="../"><img class="wordmark" src="../assets/eeep-lockup.svg" width="122" height="39" alt="EEEP"></a><nav aria-label="Main"><a href="../#demo">Demo</a><a href="./">Specification</a><a href="ko.html" lang="ko">한국어</a></nav></div></header>
+<main id="main" class="wrap docs"><aside aria-label="On this page"><a href="./">Back to the specification</a></aside><article><h1>Security notes for this draft</h1>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>Draft behavior and remaining obligations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fake exam notice suppresses unrelated help</td>
+<td>Only a configured issuer and scoped authenticated input context can activate rules; visual detection does not qualify here.</td>
+</tr>
+<tr>
+<td>Old policy reused after update</td>
+<td>Require the currently reported version from a trusted resolver on each decision; no stale fallback. Durable version state and rollback defenses are deployment requirements.</td>
+</tr>
+<tr>
+<td>Key confusion</td>
+<td>Pin the audience, issuer, ref and message type; resolve keys by issuer/key/role and use a single approved algorithm. Rotate and archive public keys with an external process not implemented here.</td>
+</tr>
+<tr>
+<td>Breach at an issuer or detector</td>
+<td>Signatures cannot compensate for a dishonest authorized signer. Store independent operational evidence and use human review.</td>
+</tr>
+<tr>
+<td>Sensitive material exposed</td>
+<td>Public ref has no student mapping. Do not upload real exam content to external services by default. Limit access, rate and retention when deploying.</td>
+</tr>
+<tr>
+<td>Incorrect association after cropping or editing</td>
+<td>Confirm the media hash on original bytes. Image-level detector validity, ambiguity and multi-source mixtures are not claimed by this draft.</td>
+</tr>
+<tr>
+<td>Service outage</td>
+<td>Distinguish UNKNOWN from INACTIVE; choose behavior according to the already established exam context.</td>
+</tr>
+<tr>
+<td>Physical cheating outside the opted-in ecosystem</td>
+<td>Out of scope. This cannot disable cameras, OS tools or non-participating AI apps.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The reference HTTP examples bind only to localhost and use intentionally public test keys. They are not deployable services. They do not implement production TLS termination, access control, image handling, log redaction, or rotation. Test with fictional questions only.</p>
+</article></main>
+<footer><div class="wrap foot"><strong>EEEP</strong><span>Experimental draft. Participation required.</span><a href="../">Home</a></div></footer></body></html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="description" content="EEEP is a draft interoperability protocol for online exam policies and evidence.">
+ <title>EEEP — One exam policy, many tools</title>
+ <link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css">
+ <script src="assets/demo.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap mast-inner">
+ <a class="brand" href="./"><img class="wordmark" src="assets/eeep-lockup.svg" width="122" height="39" alt="EEEP"></a>
+ <nav aria-label="Main"><a href="#demo">Demo</a><a href="docs/">Specification</a><a href="docs/ko.html" lang="ko">한국어</a></nav>
+</div></header>
+<main id="main">
+ <section class="hero wrap" aria-labelledby="headline">
+  <div class="hero-copy">
+   <h1 id="headline">One exam policy,<br>many tools.</h1>
+   <p>EEEP lets online exam platforms send verifiable rules to participating AI apps, and lets investigators check where a leaked exam image came from.</p>
+   <div class="actions"><a class="button primary" href="#demo">Try the verifier <svg class="arrow" width="14" height="14" viewBox="0 0 15 15" fill="none" aria-hidden="true"><path d="M3 3l9 9M12 3v9H3" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="button" href="docs/">Read the spec <svg class="arrow" width="14" height="14" viewBox="0 0 15 15" fill="none" aria-hidden="true"><path d="M3 12h9V3M12 3 3 12" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+   <p class="note">Read “Triple EP” <span aria-hidden="true">/</span> Draft 0.1 <span aria-hidden="true">/</span> Reference implementations in Python and Node.js</p>
+  </div>
+  <div class="map" aria-label="An exam platform sends a signed policy to a participating assistant and signed issuance to an evidence verifier.">
+   <div class="map-top"><span>MESSAGE FLOW</span><span>EEEP / 0.1</span></div>
+   <div class="map-in">
+    <div class="source"><span>01</span><strong>Exam platform</strong></div>
+    <svg class="routing" viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true">
+     <defs><marker id="arr" markerWidth="6" markerHeight="6" refX="4.4" refY="3" orient="auto"><path d="M0 0 6 3 0 6" fill="none" stroke="#273ca4" stroke-width="1"/></marker></defs>
+     <path d="M200 0V25H100V95M200 25H300V95" fill="none" stroke="#273ca4" vector-effect="non-scaling-stroke"/>
+     <path d="M100 86V96" stroke="#273ca4" marker-end="url(#arr)" vector-effect="non-scaling-stroke"/><path d="M300 86V96" stroke="#273ca4" marker-end="url(#arr)" vector-effect="non-scaling-stroke"/>
+     <circle cx="200" cy="25" r="4" fill="#273ca4"/>
+    </svg>
+    <div class="route-copy"><span>Signed policy</span><span>Signed issuance</span></div>
+    <div class="destinations">
+     <div><span>02</span><strong>AI assistant</strong><small>Apply rules during the exam</small></div>
+     <div><span>03</span><strong>Evidence verifier</strong><small>Verify output after a leak</small></div>
+    </div>
+   </div>
+   <div class="map-bottom"><span>Same format, separate roles</span><span>FIG. 01</span></div>
+  </div>
+ </section>
+ <section class="lab wrap" id="demo" aria-labelledby="lab-title">
+  <div class="lab-head"><div><h2 id="lab-title">Try a signed policy.</h2><p>Pick a scenario. Your browser verifies the same demo policy the Python reference issuer signed. No model or account needed.</p></div><a href="docs/#run-locally">Run both implementations <svg class="arrow" width="14" height="14" viewBox="0 0 15 15" fill="none" aria-hidden="true"><path d="M3 12h9V3M12 3 3 12" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  <div class="console">
+   <div class="console-top"><span class="dot" aria-hidden="true"></span><strong>Policy verifier</strong><span class="fixture">PUBLIC TEST FIXTURE</span></div>
+   <div class="console-grid">
+    <div class="scenarios" aria-label="Policy scenarios">
+     <button type="button" data-mode="active" aria-pressed="true"><span>01</span> Exam in progress</button>
+     <button type="button" data-mode="ended" aria-pressed="false"><span>02</span> Exam ended</button>
+     <button type="button" data-mode="tampered" aria-pressed="false"><span>03</span> Signature changed</button>
+     <button type="button" data-mode="wrong" aria-pressed="false"><span>04</span> Wrong exam reference</button>
+    </div>
+    <div class="result" aria-live="polite" aria-atomic="true">
+     <dl class="result-rows"><div><dt>Signature</dt><dd id="sig">Checking…</dd></div><div><dt>Scope</dt><dd id="scope">—</dd></div><div><dt>Time window</dt><dd id="window">—</dd></div></dl>
+     <div class="verdict"><span>RESULT</span><strong id="result">Checking…</strong></div>
+     <p id="outcome">Runs locally in this browser.</p>
+    </div>
+   </div>
+   <noscript><p class="noscript">Enable JavaScript to run this fixture, or read the specification below.</p></noscript>
+  </div>
+ </section>
+ <section class="spec-strip wrap" aria-labelledby="spec-heading">
+  <h2 id="spec-heading">Two jobs, clearly separated.</h2>
+  <div><h3>During the exam</h3><p>Assistants that implement EEEP verify the issuer, scope, and time before applying rules. An unknown signal must not block unrelated requests.</p></div>
+  <div><h3>After a leak</h3><p>Link a signed detector report to a signed exam issuance and the exact submitted file. A match is about the issued screen, not the person who took the photo.</p></div>
+ </section>
+</main>
+<footer><div class="wrap foot"><strong>EEEP</strong><span>Experimental draft. Participation required.</span><a href="docs/#limits">Read the limits</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,206 @@
+{
+  "about": "Public synthetic fixture. Reuse these vectors, not their test keys.",
+  "format": "eeep-policy-v1",
+  "vectors": [
+    {
+      "context": {
+        "aud": "demo-assistant",
+        "current_version": 1,
+        "iss": "lms_py",
+        "now": 1800000120,
+        "ref": "AQEBAQEBAQEBAQEBAQEBAQ",
+        "token": "eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiZml4dHVyZSIsInR5cCI6ImVlZXAtcG9saWN5LXYxK2p3cyJ9.eyJhdWQiOiJkZW1vLWFzc2lzdGFudCIsImV4cCI6MTgwMDAwMDE4MCwiaWF0IjoxODAwMDAwMDAwLCJpc3MiOiJsbXNfcHkiLCJuYmYiOjE4MDAwMDAwNjAsInJlZiI6IkFRRUJBUUVCQVFFQkFRRUJBUUVCQVEiLCJydWxlIjoiTk9fRElSRUNUX0FOU1dFUiIsInZlciI6MX0._rBFlh4zsdui2eF-czv8XeD9ES4MxHcKPUJjKeiMhvXiAUh5XNZ5DBKZNtAsC0YjrwOvdFMJbgDWRXqFnUZQCA",
+        "trust": {
+          "lms_js": {
+            "fixture": {
+              "types": [
+                "eeep-policy-v1+jws",
+                "eeep-issue-v1+jws"
+              ],
+              "x": "oJql9HpnWYAv-VX43C0qFKXJnSO-l_hkEn_5ODRVpPA"
+            }
+          },
+          "lms_py": {
+            "fixture": {
+              "types": [
+                "eeep-policy-v1+jws",
+                "eeep-issue-v1+jws"
+              ],
+              "x": "0EqyMnQrtKs6E2i9RhXk5tAiSrcaAWuvhSCjMsl3hzc"
+            }
+          },
+          "optical_lab": {
+            "fixture": {
+              "types": [
+                "eeep-report-v1+jws"
+              ],
+              "x": "F8t5-ytBIPKx7GXkGY1uCLKOgT_rAeSkAIObheGAgM4"
+            }
+          }
+        }
+      },
+      "expected": "NO_DIRECT_ANSWER",
+      "name": "active"
+    },
+    {
+      "context": {
+        "aud": "demo-assistant",
+        "current_version": 1,
+        "iss": "lms_py",
+        "now": 1800000180,
+        "ref": "AQEBAQEBAQEBAQEBAQEBAQ",
+        "token": "eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiZml4dHVyZSIsInR5cCI6ImVlZXAtcG9saWN5LXYxK2p3cyJ9.eyJhdWQiOiJkZW1vLWFzc2lzdGFudCIsImV4cCI6MTgwMDAwMDE4MCwiaWF0IjoxODAwMDAwMDAwLCJpc3MiOiJsbXNfcHkiLCJuYmYiOjE4MDAwMDAwNjAsInJlZiI6IkFRRUJBUUVCQVFFQkFRRUJBUUVCQVEiLCJydWxlIjoiTk9fRElSRUNUX0FOU1dFUiIsInZlciI6MX0._rBFlh4zsdui2eF-czv8XeD9ES4MxHcKPUJjKeiMhvXiAUh5XNZ5DBKZNtAsC0YjrwOvdFMJbgDWRXqFnUZQCA",
+        "trust": {
+          "lms_js": {
+            "fixture": {
+              "types": [
+                "eeep-policy-v1+jws",
+                "eeep-issue-v1+jws"
+              ],
+              "x": "oJql9HpnWYAv-VX43C0qFKXJnSO-l_hkEn_5ODRVpPA"
+            }
+          },
+          "lms_py": {
+            "fixture": {
+              "types": [
+                "eeep-policy-v1+jws",
+                "eeep-issue-v1+jws"
+              ],
+              "x": "0EqyMnQrtKs6E2i9RhXk5tAiSrcaAWuvhSCjMsl3hzc"
+            }
+          },
+          "optical_lab": {
+            "fixture": {
+              "types": [
+                "eeep-report-v1+jws"
+              ],
+              "x": "F8t5-ytBIPKx7GXkGY1uCLKOgT_rAeSkAIObheGAgM4"
+            }
+          }
+        }
+      },
+      "expected": "INACTIVE",
+      "name": "ends at exp"
+    },
+    {
+      "context": {
+        "aud": "demo-assistant",
+        "current_version": 1,
+        "iss": "lms_py",
+        "now": 1800000120,
+        "ref": "AAAAAAAAAAAAAAAAAAAAAA",
+        "token": "eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiZml4dHVyZSIsInR5cCI6ImVlZXAtcG9saWN5LXYxK2p3cyJ9.eyJhdWQiOiJkZW1vLWFzc2lzdGFudCIsImV4cCI6MTgwMDAwMDE4MCwiaWF0IjoxODAwMDAwMDAwLCJpc3MiOiJsbXNfcHkiLCJuYmYiOjE4MDAwMDAwNjAsInJlZiI6IkFRRUJBUUVCQVFFQkFRRUJBUUVCQVEiLCJydWxlIjoiTk9fRElSRUNUX0FOU1dFUiIsInZlciI6MX0._rBFlh4zsdui2eF-czv8XeD9ES4MxHcKPUJjKeiMhvXiAUh5XNZ5DBKZNtAsC0YjrwOvdFMJbgDWRXqFnUZQCA",
+        "trust": {
+          "lms_js": {
+            "fixture": {
+              "types": [
+                "eeep-policy-v1+jws",
+                "eeep-issue-v1+jws"
+              ],
+              "x": "oJql9HpnWYAv-VX43C0qFKXJnSO-l_hkEn_5ODRVpPA"
+            }
+          },
+          "lms_py": {
+            "fixture": {
+              "types": [
+                "eeep-policy-v1+jws",
+                "eeep-issue-v1+jws"
+              ],
+              "x": "0EqyMnQrtKs6E2i9RhXk5tAiSrcaAWuvhSCjMsl3hzc"
+            }
+          },
+          "optical_lab": {
+            "fixture": {
+              "types": [
+                "eeep-report-v1+jws"
+              ],
+              "x": "F8t5-ytBIPKx7GXkGY1uCLKOgT_rAeSkAIObheGAgM4"
+            }
+          }
+        }
+      },
+      "expected": "UNKNOWN",
+      "name": "wrong scope"
+    },
+    {
+      "context": {
+        "aud": "demo-assistant",
+        "current_version": 1,
+        "iss": "lms_py",
+        "now": 1800000120,
+        "ref": "AQEBAQEBAQEBAQEBAQEBAQ",
+        "token": "eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiZml4dHVyZSIsInR5cCI6ImVlZXAtcG9saWN5LXYxK2p3cyJ9.eyJhdWQiOiJkZW1vLWFzc2lzdGFudCIsImV4cCI6MTgwMDAwMDE4MCwiaWF0IjoxODAwMDAwMDAwLCJpc3MiOiJsbXNfcHkiLCJuYmYiOjE4MDAwMDAwNjAsInJlZiI6IkFRRUJBUUVCQVFFQkFRRUJBUUVCQVEiLCJydWxlIjoiTk9fRElSRUNUX0FOU1dFUiIsInZlciI6MX0._7BFlh4zsdui2eF-czv8XeD9ES4MxHcKPUJjKeiMhvXiAUh5XNZ5DBKZNtAsC0YjrwOvdFMJbgDWRXqFnUZQCA",
+        "trust": {
+          "lms_js": {
+            "fixture": {
+              "types": [
+                "eeep-policy-v1+jws",
+                "eeep-issue-v1+jws"
+              ],
+              "x": "oJql9HpnWYAv-VX43C0qFKXJnSO-l_hkEn_5ODRVpPA"
+            }
+          },
+          "lms_py": {
+            "fixture": {
+              "types": [
+                "eeep-policy-v1+jws",
+                "eeep-issue-v1+jws"
+              ],
+              "x": "0EqyMnQrtKs6E2i9RhXk5tAiSrcaAWuvhSCjMsl3hzc"
+            }
+          },
+          "optical_lab": {
+            "fixture": {
+              "types": [
+                "eeep-report-v1+jws"
+              ],
+              "x": "F8t5-ytBIPKx7GXkGY1uCLKOgT_rAeSkAIObheGAgM4"
+            }
+          }
+        }
+      },
+      "expected": "UNKNOWN",
+      "name": "signature changed"
+    },
+    {
+      "context": {
+        "aud": "demo-assistant",
+        "current_version": 2,
+        "iss": "lms_py",
+        "now": 1800000120,
+        "ref": "AQEBAQEBAQEBAQEBAQEBAQ",
+        "token": "eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiZml4dHVyZSIsInR5cCI6ImVlZXAtcG9saWN5LXYxK2p3cyJ9.eyJhdWQiOiJkZW1vLWFzc2lzdGFudCIsImV4cCI6MTgwMDAwMDE4MCwiaWF0IjoxODAwMDAwMDAwLCJpc3MiOiJsbXNfcHkiLCJuYmYiOjE4MDAwMDAwNjAsInJlZiI6IkFRRUJBUUVCQVFFQkFRRUJBUUVCQVEiLCJydWxlIjoiTk9fRElSRUNUX0FOU1dFUiIsInZlciI6MX0._rBFlh4zsdui2eF-czv8XeD9ES4MxHcKPUJjKeiMhvXiAUh5XNZ5DBKZNtAsC0YjrwOvdFMJbgDWRXqFnUZQCA",
+        "trust": {
+          "lms_js": {
+            "fixture": {
+              "types": [
+                "eeep-policy-v1+jws",
+                "eeep-issue-v1+jws"
+              ],
+              "x": "oJql9HpnWYAv-VX43C0qFKXJnSO-l_hkEn_5ODRVpPA"
+            }
+          },
+          "lms_py": {
+            "fixture": {
+              "types": [
+                "eeep-policy-v1+jws",
+                "eeep-issue-v1+jws"
+              ],
+              "x": "0EqyMnQrtKs6E2i9RhXk5tAiSrcaAWuvhSCjMsl3hzc"
+            }
+          },
+          "optical_lab": {
+            "fixture": {
+              "types": [
+                "eeep-report-v1+jws"
+              ],
+              "x": "F8t5-ytBIPKx7GXkGY1uCLKOgT_rAeSkAIObheGAgM4"
+            }
+          }
+        }
+      },
+      "expected": "UNKNOWN",
+      "name": "stale version"
+    }
+  ]
+}
