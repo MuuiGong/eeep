@@ -98,3 +98,5 @@ footer{border-top:1px solid var(--line)}
 .arrow{display:inline-block;vertical-align:-.13em;flex:none}
 
 .brand img.wordmark{width:122px;height:auto}@media(max-width:720px){.brand img.wordmark{width:100px}}
+
+@media(max-width:360px){.mast-inner{gap:8px}.brand img.wordmark{width:78px}nav{gap:8px;font-size:.78rem}}
