@@ -5,7 +5,7 @@
 **An open protocol for verifying exam policies before an AI app answers.**  
 Pronounced **Triple EP**. The wire protocol is an experimental draft.
 
-[Try the live verifier](https://eeep.pages.dev/#demo) · [Read the wire specification](docs/SPEC.md) · [한국어](docs/README.ko.md) · [Trust and security](docs/SECURITY.md)
+[Try the live verifier](https://eeep.pages.dev/#demo) · [Read the wire specification](docs/SPEC.md) · [한국어](docs/README.ko.md) · [Provider adoption brief](docs/ADOPTION.md) · [Trust and security](docs/SECURITY.md)
 
 A policy written inside an exam photo is just image content. With EEEP, a participating AI app can verify a separate, signed policy issued by a trusted exam organizer. If the submitted item is verified and the restriction is active, the host can enforce it **before generation**. After expiry, EEEP no longer imposes that exam restriction.
 
@@ -40,6 +40,7 @@ The Python and Node implementations cross-check signed policies and evidence ove
 
 | Read next | What you get |
 | --- | --- |
+| [Provider adoption brief](docs/ADOPTION.md) | What to implement and how to evaluate the first integration |
 | [Wire specification](docs/SPEC.md) | Endpoints, JWS fields, validation rules, and failure behavior |
 | [Reference and examples](docs/READING.md) | Where to start in the repository |
 | [Contributing](CONTRIBUTING.md) | Compatibility expectations and how to propose changes |
