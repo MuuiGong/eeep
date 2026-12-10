@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 358" width="1040" height="358" role="img" aria-labelledby="t d">
+<title id="t">Same item, different policy states</title><desc id="d">In the signed test fixture, direct answers are withheld while active. When the policy expires the EEEP restriction is inactive. A changed signature or another exam reference yields unverified.</desc>
+<rect width="1040" height="358" rx="24" fill="#f5f7ff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="48" y="55" font-size="17" letter-spacing="2" font-weight="700" fill="#3046a9">POLICY VERIFIER / SYNTHETIC FIXTURE</text>
+<text x="47" y="104" font-size="32" font-weight="700" fill="#192546">Same item. Different answer policy.</text>
+<g transform="translate(48 135)"><rect width="452" height="144" rx="16" fill="#ffffff" stroke="#c8d3f0"/><rect x="17" y="17" width="94" height="29" rx="14" fill="#faebee"/><text x="64" y="37" text-anchor="middle" font-size="13" font-weight="700" fill="#912b51">ACTIVE</text><text x="19" y="83" font-size="24" font-weight="700" fill="#192546">Hold the direct answer</text><text x="19" y="115" font-size="17" fill="#465675">Valid signature, matching item, active window.</text></g>
+<g transform="translate(540 135)"><rect width="452" height="144" rx="16" fill="#ffffff" stroke="#c8d3f0"/><rect x="17" y="17" width="114" height="29" rx="14" fill="#e1f1eb"/><text x="74" y="37" text-anchor="middle" font-size="13" font-weight="700" fill="#145e49">INACTIVE</text><text x="19" y="83" font-size="24" font-weight="700" fill="#192546">Exam restriction ends</text><text x="19" y="115" font-size="17" fill="#465675">Valid policy, now outside its signed window.</text></g>
+<text x="49" y="323" font-size="17" fill="#465675">Changed signature or wrong reference? Unverified. No exam restriction from that signal.</text>
+</g></svg>
