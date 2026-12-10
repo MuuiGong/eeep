@@ -2,7 +2,9 @@
 
 ## 1. Scope and bootstrapping
 
-Triple EP supports (a) declaring how opted-in assistants should respond to active online-exam content and (b) exchanging verifiable session-output evidence during a later investigation. These flows are independent: leaving evidence unauthenticated must not suppress a valid current policy, and policy expiry must not invalidate historical evidence.
+Triple EP supports (a) declaring how opted-in assistants should respond to active exam content and (b) exchanging verifiable session-output evidence during a later investigation. These flows are independent: leaving evidence unauthenticated must not suppress a valid current policy, and policy expiry must not invalidate historical evidence.
+
+The policy wire format is independent of how an exam item was delivered or recognized. A participating app can use authenticated exam context or a trusted input adapter of its choice. EEEP does not require Screenmark or any detector, watermark, recognition vendor, or disclosure of implementation source. A private reference experiment covers synthetic screen photos. A print-specific adapter and physical print-to-camera validation are future work, not part of this release.
 
 A trust profile is configured out of band for each participating organization. It names the trusted resolver base origin, the expected issuer ID, intended audience, and allowed verification keys by (issuer ID, key ID, token type). Production must use HTTPS with normal server authentication, an appropriate authorization boundary, a resolver allowlist, no redirects, and per-tenant key scope. Do not use URLs, issuer keys, DNS hints, or timestamps read from a photo as trusted configuration. Local demo uses HTTP on loopback only and explicit timestamps for deterministic tests.
 
