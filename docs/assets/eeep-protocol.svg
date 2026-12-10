@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 594" width="1040" height="594" role="img" aria-labelledby="title desc">
+<title id="title">EEEP protocol flow</title><desc id="desc">A trusted input adapter verifies the exam item, a participating AI app verifies a signed policy, then the host applies the verified active restriction before generation.</desc>
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#a9b5e3" opacity=".45"/></pattern><marker id="arrow" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3d4cac"/></marker></defs>
+<rect width="1040" height="594" rx="26" fill="#f5f7ff"/>
+<path d="M675 0h338a27 27 0 0 1 27 27v185H675z" fill="url(#dots)"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="58" y="72" font-size="22" letter-spacing="4" font-weight="700" fill="#3348ad">EEEP</text>
+<rect x="852" y="40" width="132" height="37" rx="18" fill="#e5eafd"/><text x="918" y="65" text-anchor="middle" font-size="15" font-weight="700" fill="#3046a9">DRAFT 0.1</text>
+<text x="56" y="134" font-size="42" font-weight="700" fill="#192546">Verify the exam policy</text>
+<text x="56" y="184" font-size="42" font-weight="700" fill="#192546">before answering.</text>
+<text x="59" y="225" font-size="20" fill="#465675">An open protocol for participating AI apps.</text>
+<path d="M 329 359 H 374" fill="none" stroke="#3d4cac" stroke-width="3" marker-end="url(#arrow)"/><path d="M 667 359 H 712" fill="none" stroke="#3d4cac" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(56 268)"><rect width="273" height="180" rx="16" fill="white" stroke="#c9d2ee"/><rect x="17" y="16" width="35" height="30" rx="7" fill="#e7ecff"/><text x="34.5" y="36" text-anchor="middle" font-size="14" font-weight="700" fill="#3046a9">01</text><text x="18" y="82" font-size="23" font-weight="700" fill="#192546">Bind the input</text><text x="18" y="114" font-size="17" fill="#465675">A trusted adapter confirms</text><text x="18" y="141" font-size="17" fill="#465675">which exam item it is.</text></g>
+<g transform="translate(383 268)"><rect width="282" height="180" rx="16" fill="white" stroke="#c9d2ee"/><rect x="17" y="16" width="35" height="30" rx="7" fill="#e7ecff"/><text x="34.5" y="36" text-anchor="middle" font-size="14" font-weight="700" fill="#3046a9">02</text><text x="18" y="82" font-size="23" font-weight="700" fill="#192546">Verify the policy</text><text x="18" y="114" font-size="17" fill="#465675">Check the issuer, signature,</text><text x="18" y="141" font-size="17" fill="#465675">scope and time window.</text></g>
+<g transform="translate(721 268)"><rect width="263" height="180" rx="16" fill="#263b9d"/><rect x="17" y="16" width="35" height="30" rx="7" fill="#5367c5"/><text x="34.5" y="36" text-anchor="middle" font-size="14" font-weight="700" fill="white">03</text><text x="18" y="82" font-size="23" font-weight="700" fill="white">Apply the rule</text><text x="18" y="114" font-size="17" fill="#f0f2ff">The host applies the rule</text><text x="18" y="141" font-size="17" fill="#f0f2ff">before generating a reply.</text></g>
+<path d="M56 488h928" stroke="#c9d2ee"/><text x="56" y="526" font-size="17" font-weight="700" fill="#3046a9">STANDARDIZED</text><text x="56" y="554" font-size="17" fill="#465675">Policy format and verification</text>
+<text x="543" y="526" font-size="17" font-weight="700" fill="#3046a9">IMPLEMENTATION CHOICE</text><text x="543" y="554" font-size="17" fill="#465675">Detector, watermark and recognition method</text>
+</g></svg>
